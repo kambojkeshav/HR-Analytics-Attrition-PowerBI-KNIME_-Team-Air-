@@ -36,10 +36,3 @@ Recall is low, so the model misses many employees who actually leave. k-Means (3
 | `HR_ANALYST_KNIME_project.knwf` | KNIME workflow |
 | `HR_Analytics_Report_Team_Air.pdf` | Project report |
 | `screenshots/` | Power BI and KNIME screenshots |
-
-## How to Run
-
-1. **Power BI:** open the `.pbix` file in Power BI Desktop.
-2. **KNIME:** use *File > Import KNIME Workflow* and select the `.knwf` file.
-3. In the **CSV Reader** node (inside KNIME), select `HR_Analytics.csv` from your computer.
-4. In the **CSV Writer** node, set your own output path for `HR_Clean.csv`, then execute the workflow.
