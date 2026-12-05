@@ -1,6 +1,6 @@
 # HR Analytics: Employee Attrition Analysis and Prediction
 
-Capstone project (Data Analysis with Power BI and KNIME), MCA, K.R. Mangalam University.
+Capstone project (Data Analysis with Power BI and KNIME)
 
 **Team Air:** Keshav Kamboj, Pawan Kumar, Pankaj
 
